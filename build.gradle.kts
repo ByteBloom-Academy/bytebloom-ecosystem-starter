@@ -11,6 +11,13 @@ repositories {
 
 dependencies {
     testImplementation(kotlin("test"))
+    testImplementation("com.google.truth:truth:1.4.5")
+    testImplementation("io.mockk:mockk:1.14.9")
+    implementation("io.insert-koin:koin-core:4.1.0")
+    testImplementation("io.insert-koin:koin-test:4.1.0")
+    testImplementation("io.insert-koin:koin-test-junit5:4.1.0")
+
+
 }
 
 tasks.test {
